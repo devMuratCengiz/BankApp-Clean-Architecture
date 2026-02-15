@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BankApp.Application/BankApp.Application.csproj" />
+    <Project Path="src/BankApp.Core/BankApp.Core.csproj" />
+    <Project Path="src/BankApp.Domain/BankApp.Domain.csproj" />
+    <Project Path="src/BankApp.Persistence/BankApp.Persistence.csproj" />
+    <Project Path="src/BankApp.WebApi/BankApp.WebApi.csproj" />
+  </Folder>
+</Solution>
